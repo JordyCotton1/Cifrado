@@ -5,10 +5,11 @@ import streamlit as st
 import string
 import pandas as pd
 
-# ================================
-# TÍTULO DE LA APP
-# ================================
-st.title("🔐 Cifrado ENK")
+st.set_page_config(
+    page_title="Cifrado ENK",
+    page_icon="🔐",  
+    layout="wide"
+)
 
 # ================================
 # DEFINICIÓN DE LETRAS A-Z
